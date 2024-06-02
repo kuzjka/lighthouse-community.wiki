@@ -7,3 +7,10 @@ The idea is to have a ESP8266 which reports its online status to the server whil
 The device sends POST requests with its ID. Server software retains timestamp of the latest report and if no reports were received in a reasonable amount of time - it is assumed that power line is down.
 
 The interface between Android App and the server is to be discussed. [Google Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) may be an option.
+
+
+### Entity model
+
+App should store information on power sensor device, its human-readable label, status and last report timestamp
+
+![pwr_sensor_entity_model](https://github.com/kuzjka/lighthouse-community/assets/1489303/bbd0e384-e60e-4d3d-a9cb-afce08dab3f2)
