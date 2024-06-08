@@ -8,8 +8,10 @@ The device sends POST requests with its ID. Server software retains timestamp of
 
 The interface between Android App and the server is to be discussed. [Google Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) may be an option.
 
+[[Initial prototype system design|Server app design v0.1]]
 
-### Entity model
+
+### Entity model (future versions)
 
 App should store information on power sensor device, its human-readable label, status and last report timestamp
 
