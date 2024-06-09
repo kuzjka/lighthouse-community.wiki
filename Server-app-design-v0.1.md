@@ -7,3 +7,9 @@ Notification is sent using Google Firebase Cloud Messaging. All users receive th
 ![interaction_0 1](https://github.com/kuzjka/lighthouse-community/assets/1489303/a3328a17-bda5-4bc7-b8ab-71245c228194)
 
 Only FCM notifier implemetation is available in v0.1. In future versions more notifier implementations will be added (probably Дах service, Telegram bot)
+
+**SensorController** provides REST API endpoint for sensor device
+
+**SensorService** stores the state of the sensor and last report timestamp. Also it has a method which execution is scheduled for regular execution. It checks the timestamp of last report from the sensor. If there were no reports for some time - 'power off' event is generated. If sensor state is 'off' and a new report is received - state is changed to 'on' and 'power on' event is generated.
+
+**Notifier** interface provides an abstraction of notification channel. v0.1 uses implementation, which notifies mobile app users via Firebase Cloud Messaging service. In future, more implementations may be added.
