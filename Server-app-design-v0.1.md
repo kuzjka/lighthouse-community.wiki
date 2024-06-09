@@ -4,9 +4,16 @@ It works with a single sensor, and provides no user authorization - i.e. everyon
 
 Notification is sent using Google Firebase Cloud Messaging. All users receive the notification non-selectively (FCM topic is used to broadcast).
 
+Basic interaction may be shown in following diagram:
+
 ![interaction_0 1](https://github.com/kuzjka/lighthouse-community/assets/1489303/a3328a17-bda5-4bc7-b8ab-71245c228194)
 
 Only FCM notifier implemetation is available in v0.1. In future versions more notifier implementations will be added (probably Дах service, Telegram bot)
+
+### Software design
+
+![AppDesign v0 1](https://github.com/kuzjka/lighthouse-community/assets/1489303/7e31a377-1a88-4605-8caa-60c6f9cddb68)
+
 
 **SensorController** provides REST API endpoint for sensor device
 
