@@ -12,4 +12,8 @@ Only FCM notifier implemetation is available in v0.1. In future versions more no
 
 **SensorService** stores the state of the sensor and last report timestamp. Also it has a method which execution is scheduled for regular execution. It checks the timestamp of last report from the sensor. If there were no reports for some time - 'power off' event is generated. If sensor state is 'off' and a new report is received - state is changed to 'on' and 'power on' event is generated.
 
+**PowerEvent** - application event showing the change of sensor state. If `powerOn` attribute is `true` - sensor has just became active. If `powerOn` is `false` - the sensor has just lost power.
+
+**NotificationManager** reacts to `PowerEvent` and calls registered notifiers to deliver the notification to end users. In v0.1 notifiers are predefined. In future versions notifiers will be selected based on the sensor which produced the event.
+
 **Notifier** interface provides an abstraction of notification channel. v0.1 uses implementation, which notifies mobile app users via Firebase Cloud Messaging service. In future, more implementations may be added.
